@@ -1,0 +1,54 @@
+p1 { text-align: center; color:black; font-family: Arial;font-size: 28px;}
+
+#pe1
+{
+font-size: 38px;
+text-align:center;
+color:rgb(6, 6, 6);
+font-family: Georgia;
+}
+
+
+#pee1
+{
+text-align:center;
+color:black;
+font-family: arial;
+}
+
+#grad1
+{
+height:200px;
+background: linear-gradient(to top left, red, yellow);  
+}
+
+h1.descrip {
+color:black; text-align:center; font-family: arial; font-size: 16px;
+}
+
+pp1 { text-align: center; color:black; font-family: arial;}
+
+div.transicion{
+width:200px;
+height:200px;
+-webkit-transition:width 2s, height 2s, -webkit-transform 2s; /* For Safari*/
+transition:width 2s, height 2s, transform 2s;
+}
+div:hover.transicion{
+width:400px;
+height:400px;
+-webkit-transform:rotate(90deg); /* Chrome, Safari, Opera */
+transform:rotate(90deg);
+}
+
+
+.cuadro {
+  background-color: white;
+  width: 500px;
+  border: 15px solid blue;
+  padding: 50px;
+  margin: 20px;
+}
+
+
+body {background-color:#ffffff;}

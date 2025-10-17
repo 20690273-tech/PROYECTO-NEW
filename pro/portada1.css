@@ -1,0 +1,168 @@
+p2{text-align:center; color:rgb(200, 255, 0); font-family:New Roman; font-size:55px}
+p3{text-align:center; color:rgb(251, 255, 0); font-size:65px}
+p4{text-align:center; color:rgb(255, 255, 255); font-size:45px}
+p5{text-align:center; color:rgb(255, 255, 255); font-family:New Roman; font-size:20px}
+
+
+       /* Estilos generales */
+       body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+       }
+    
+
+    
+        .imgc{
+            border:2px solid #a1a1a1;
+            padding:10px 20px; 
+            background:#dddddd;
+            width:100px;
+            border-radius:30px;
+        
+        }
+        
+    .carousel-caption{
+        border:2px solid #a1a1a1;
+        padding:10px 20px; 
+        background:#dddddd;
+        width:100px;
+        border-radius:40px;
+        }
+
+        table {
+            width: 100%; /* Establece el ancho de la tabla al 50% del contenedor */
+            border-collapse: collapse; /* Fusiona los bordes de las celdas */
+            margin: 0px auto; /* Centra la tabla horizontalmente */
+          }
+          
+          /* Estilos para las celdas encabezadas */
+          th {
+            background-color: #007bff; /* Color de fondo */
+            color: #fff; /* Color del texto */
+            padding: 10px; /* Espaciado interno */
+          }
+          
+          /* Estilos para las celdas de datos */
+          td {
+            border: false; /* Borde de las celdas */
+            padding: 10px; /* Espaciado interno */
+          }
+
+   
+#dish{
+    color:rgb(255, 255, 255);
+    font-family:New Roman;
+
+}
+#content2{
+    background-color: #777575;
+    height: 100px;
+}
+#content3{
+    background-color: #ebebeb;
+    height: 50%;
+    align-content: center;
+}
+    /* Estilos para el encabezado */
+    .header2 {
+        font-size: 90%;
+        
+        background-color: #4d4a4a;
+        
+        color: #fff;
+        padding: 25px;
+        text-align: center;
+        
+    }
+
+.descarga{
+   
+    top: 30px;
+    left: 60px; 
+}
+
+    /* Estilos para el logotipo de la empresa */
+    .logo {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+    }
+
+    .logo img {
+        width: 120px;
+        height: 120px;
+        border-radius: 80%; /* Esto crea un borde circular */
+        overflow: hidden;
+    }
+
+    /* Estilos para el menú */
+    .menu {
+        background-color: #444;
+        color: #fff;
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Estilos para los botones del menú */
+    .menu button {
+        background-color: #333;
+        color: #fff;
+        padding: 10px 20px;
+        border: none;
+        cursor: pointer;
+        margin: 5px;
+    }
+
+    /* Estilos para los botones desplegables */
+    .dropdown {
+        position: relative;
+        display: inline-block;
+    
+    }
+
+    .dropdown-content {
+        display: none;
+        position: absolute;
+        background-color: #807c7c;
+        min-width: 160px;
+        z-index: 1;
+       
+    }
+
+    .dropdown-content a {
+        color: #ffffff;
+        padding: 10px 20px;
+        text-decoration: none;
+        display: block;
+    }
+
+    .dropdown:hover .dropdown-content {
+        display: block;
+        padding: 15px 10px;
+    }
+
+    /* Estilos para la sección de imágenes y texto */
+    .content {
+        
+        background-image: url(fondo.jpg);
+        padding: 20px;
+        text-align: center;
+        color:rgb(255, 255, 255);
+    font-family:New Roman;
+        height: 1100px;
+        
+    }
+
+    .content img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Estilos específicos para dispositivos móviles */
+    @media (max-width: 768px) {
+        .menu button {
+            padding: 8px 16px;
+            font-size: 14px;
+        }
+    }
